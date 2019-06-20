@@ -1,0 +1,3 @@
+The RSPP is one where given a set of n rectangles, each with dimensions wi x hi, and a sheet with a set width and infinite height, an ordering is desired in which the overall height of the sheet is minimized.
+
+PCPP attempts to solve this particular problem with a small variation. Since the datasets that PCPP was tasked to work on had the optimal height given, PCPP attempts to place rectangles on this given optimal sheet size. If a rectangle did not fit on that sheet, the rectangle was simply not placed. After all rectangles had been packed (or attempted to be packed) the amount of wasted space on the sheet and the number of misfit rectangles was recorded.
