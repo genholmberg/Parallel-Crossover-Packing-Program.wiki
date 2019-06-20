@@ -1,0 +1,4 @@
+While PCPP uses an EA to search for an optimal ordering of rectangles so the rectangles fit on a given optimal sheet, it is beneficial to see how these results compare against a non-evolutionary heuristic.
+An intuitive way of packing a set of rectangles, as to minimize the amount of wasted space, is to order the rectangles from greatest area to smallest area and place them in that order. This way the smallest rectangles will be the last rectangles to be packed.
+
+Before PCPP was used, the results of ordered area packing were found. This was done for all 21 datasets. A listing of these results can be found in Table A in the Appendix. A trend is seen while looking at results from the ordered area heuristic. As the problems get more complex, more rectangles are unable to fit onto the optimal sheet. Conversely, as the problems get more complex, less wasted space is created.
